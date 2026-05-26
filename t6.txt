@@ -1,0 +1,23 @@
+# 6. Git and GitHub Notes
+
+What is Git?
+Git is a distributed version control system used to track changes in source code during software development.
+
+What is GitHub?
+GitHub is a cloud-based platform where developers store, manage, and share Git repositories.
+
+Features of Git
+- Tracks code changes
+- Supports collaboration
+- Maintains project history
+- Allows branching and merging
+- Helps in backup and recovery
+
+Basic Git Commands
+
+git init
+git add .
+git commit -m "First Commit"
+git branch -M main
+git remote add origin <repository_link>
+git push -u origin main

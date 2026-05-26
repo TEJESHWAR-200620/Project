@@ -1,0 +1,29 @@
+# 7. What is the Use of Git?
+
+1. Version Control
+   - Tracks every change in the project.
+
+2. Team Collaboration
+   - Multiple developers can work on the same project.
+
+3. Backup
+   - Stores project history safely.
+
+4. Branching
+   - Developers can work on new features separately.
+
+5. Easy Bug Fixing
+   - Previous versions can be restored easily.
+
+6. Open Source Contribution
+   - Developers can contribute to public projects.
+
+7. Project Management
+   - Helps manage software development efficiently.
+
+Advantages of Git
+- Fast and efficient
+- Free and open source
+- Secure
+- Easy to learn
+- Widely used in companies
